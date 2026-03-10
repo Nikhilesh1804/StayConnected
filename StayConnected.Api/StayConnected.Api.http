@@ -1,0 +1,6 @@
+@StayConnected.Api_HostAddress = http://localhost:5192
+
+GET {{StayConnected.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
